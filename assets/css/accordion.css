@@ -1,0 +1,118 @@
+.faq-section {
+  background-color: var(--black);
+  color: var(--text-primary);
+  font-family: "Inter", system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  /* padding: 40px 20px; */
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+.faq-title {
+  text-align: center;
+  margin: 1.5rem 0 2rem;
+}
+.faq-section h2 {
+  font-size: 40px;
+}
+.faq-section h2,
+.faq-section p {
+  color: #fff;
+}
+.faq-section p {
+  font-size: 14px;
+  margin-top: 0.5rem;
+}
+.faq-wrapper {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  background: var(--gray-600);
+  color: var(--text-primary);
+  border: 0.5px solid var(--gray-200);
+  padding: 10px 24px;
+  border-radius: 99px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+}
+
+.tab-btn[aria-selected="true"] {
+  background: var(--text-primary);
+  color: var(--black);
+  border-color: var(--text-primary);
+}
+
+.accordion-item {
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.2);
+}
+
+.accordion-trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 24px 0;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.icon {
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(45deg);
+  transition: transform var(--transition-speed) ease;
+}
+
+.accordion-trigger[aria-expanded="true"] .icon {
+  transform: rotate(225deg);
+}
+
+.accordion-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--transition-speed) ease-out;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+.accordion-inner p {
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.accordion-trigger[aria-expanded="true"] + .accordion-content {
+  grid-template-rows: 1fr;
+}
+
+.accordion-inner p {
+  padding-bottom: 24px;
+  margin: 0;
+}

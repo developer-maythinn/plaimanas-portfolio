@@ -1,0 +1,41 @@
+.marquee {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.track {
+  display: inline-flex;
+  align-items: center;
+  gap: 4rem;
+
+  animation: scroll-left 20s linear infinite;
+  will-change: transform;
+}
+
+.content-group {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  font-weight: 800;
+  font-size: 3.75rem;
+  letter-spacing: 1px;
+}
+.content-group span {
+  color: #fff;
+  font-weight: 900;
+  font-family: "Hanken Grotesk";
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

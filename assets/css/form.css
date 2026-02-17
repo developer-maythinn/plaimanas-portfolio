@@ -1,0 +1,244 @@
+.form-section {
+  background-color: var(--text-main);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  /* padding: 40px 20px; */
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.info-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  /* min-height: 450px; */
+}
+
+.form-title {
+  font-size: var(--fs-lg);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--black);
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.homepage-link {
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 1rem 1.5rem;
+  display: inline-block;
+}
+
+.form-col {
+  width: 100%;
+}
+.selected-text {
+  color: var(--black-300);
+}
+.radio-group {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.radio-label input {
+  accent-color: var(--text-main);
+  transform: scale(1.2);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+  row-gap: 50px;
+  margin-bottom: 50px;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-field {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--black-500);
+  padding: 10px 0 5px 0;
+  font-size: 1rem;
+  color: var(--text-main);
+  background: transparent;
+  outline: none;
+  border-radius: 0;
+}
+
+.floating-label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  font-size: 0.9rem;
+  color: var(--black-300);
+  pointer-events: none;
+  transition: all 0.2s ease-out;
+  transform-origin: left top;
+}
+
+.input-field:focus ~ .floating-label,
+.input-field:not(:placeholder-shown) ~ .floating-label {
+  transform: translateY(-24px) scale(0.85);
+  color: var(--text-main);
+  font-weight: 600;
+}
+.input-field:not(:placeholder-shown) ~ .floating-label {
+  color: var(--black-300);
+}
+
+.input-field:focus {
+  border-bottom-color: var(--text-main);
+}
+
+.custom-dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-trigger {
+  width: 100%;
+  padding: 10px 0 5px 0;
+  border-bottom: 1px solid var(--black-500);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--black-300);
+  transition: border-color 0.3s;
+}
+
+.dropdown-trigger.has-value {
+  color: var(--text-main);
+}
+.custom-dropdown:hover .dropdown-trigger {
+  border-bottom-color: #666;
+}
+
+.arrow {
+  border: solid var(--black-300);
+  border-width: 0 1px 1px 0;
+  display: inline-block;
+  padding: 3px;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.3s;
+}
+
+.custom-dropdown.open .arrow {
+  transform: rotate(225deg) translateY(-2px);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  margin-top: 10px;
+  padding: 10px 0;
+  border-radius: 4px;
+}
+
+.custom-dropdown.open .dropdown-menu {
+  display: block;
+}
+
+.dropdown-item {
+  padding: 12px 20px;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  transition: background 0.1s;
+}
+
+.dropdown-item:hover {
+  background-color: #f7f7f7;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  font-size: 0.9rem;
+  color: #666;
+  cursor: pointer;
+}
+.checkbox-group input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--text-main);
+}
+
+.btn-submit {
+  background-color: var(--black);
+  color: #fff;
+  border: none;
+  padding: 17px 46px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.btn-submit:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .info-col {
+    min-height: auto;
+    margin-bottom: 20px;
+  }
+  .form-title {
+    font-size: 2.5rem;
+  }
+  .homepage-link {
+    margin-top: 30px;
+  }
+}
