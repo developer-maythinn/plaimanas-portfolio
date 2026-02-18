@@ -248,7 +248,7 @@ ul {
   margin-top: 30vh;
   color: white;
   font-size: 3rem;
-  margin-bottom: -10px;
+  /* margin-bottom: -10px; */
   font-size: 5rem;
   font-weight: 900;
 }
@@ -309,6 +309,7 @@ ul {
   .bestseller-section .sticky-container {
     min-height: 28rem;
   }
+
   .bestseller-section .sticky-text {
     margin-top: 28vh;
   }
@@ -361,10 +362,10 @@ ul {
   }
   .sticky-text {
     font-size: 2.5rem;
-    margin-top: 20vh;
+    margin-top: 15vh;
   }
   .bestseller-section .sticky-text {
-    margin-top: 20vh;
+    margin-top: 15vh;
   }
   .bg-image {
     min-width: 260px;
@@ -391,18 +392,19 @@ ul {
 
 @media (max-width: 480px) {
   :root {
-    --section-padding-x: 0.75rem;
+    --section-padding-x: 1rem;
   }
   .nav-header nav ul {
     gap: 0.6rem;
   }
 
   .sticky-text {
-    margin-top: 15vh;
+    margin-top: 18vh;
   }
   .bestseller-section .sticky-text {
-    margin-top: 15vh;
+    margin-top: 12vh;
   }
+ 
 
   .bestseller-section .sticky-container {
     min-height: 13rem;

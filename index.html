@@ -88,7 +88,9 @@
             <li><a href="#elle" class="menu-link">ELLE</a></li>
             <li><a href="#gq" class="menu-link">GQ</a></li>
             <li>
-              <a href="#lofficiel" class="menu-link">L’OFFICIAL THAILAND</a>
+              <a href="#lofficiel" class="menu-link"
+                >L&rsquo;OFFICIAL THAILAND</a
+              >
             </li>
             <li><a href="#numero" class="menu-link">NUMERO</a></li>
             <li><a href="#vogue" class="menu-link">VOGUE</a></li>
@@ -104,7 +106,7 @@
     </div>
 
     <section class="hero-section">
-      <video src="assets/images/mockup_video576.mp4"></video>
+      <video src="assets/images/mockup_video576.mp4" autoplay muted></video>
     </section>
     <div class="section-container">
       <section class="new-section">
@@ -128,7 +130,11 @@
         <div class="scroll-wrapper">
           <div class="sticky-container">
             <div class="bg-video">
-              <video src="assets/images/best-seller-video.mp4"></video>
+              <video
+                src="assets/images/best-seller-video.mp4"
+                autoplay
+                muted
+              ></video>
             </div>
 
             <h2 class="sticky-text">bestseller</h2>
@@ -155,6 +161,8 @@
               muted
               loop
               playsinline
+              autoplay
+              muted
             ></video>
           </div>
 
@@ -318,7 +326,7 @@
         <div class="container">
           <div class="info-col">
             <div>
-              <h1 class="form-title">MAKE AN<br />INQUIRY</h1>
+              <h1 class="form-title">MAKE AN INQUIRY</h1>
               <p class="subtitle">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
                 ornare, nisl non rhoncus commodo.
@@ -330,11 +338,17 @@
             <form id="inquiryForm">
               <div class="radio-group">
                 <label class="radio-label"
-                  ><input type="radio" name="type" value="onsite" checked />
-                  Onsite</label
+                  ><input
+                    type="radio"
+                    name="type"
+                    value="onsite"
+                    checked
+                  /><span class="dot"></span> Onsite</label
                 >
                 <label class="radio-label"
-                  ><input type="radio" name="type" value="hybrid" />
+                  ><input type="radio" name="type" value="hybrid" /><span
+                    class="dot"
+                  ></span>
                   Hybrid</label
                 >
               </div>
@@ -399,7 +413,7 @@
 
               <label class="checkbox-group">
                 <input type="checkbox" required />
-                I agree to all terms & conditions
+                <span class="box"></span> I agree to all terms & conditions
               </label>
 
               <button type="submit" class="btn-submit">SEND</button>

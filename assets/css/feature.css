@@ -14,7 +14,7 @@
 }
 
 .feature-card h3 {
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 700;
   text-transform: uppercase;
   margin-bottom: 1rem;
@@ -24,14 +24,14 @@
 
 .feature-card p,
 .feature-card ins {
-  font-size: 0.9rem;
-  line-height: 1.6;
+  font-size: 14px;
+  line-height: 1.4;
   color: rgba(0, 0, 0, 0.6);
 }
 
 @media (max-width: 768px) {
   .feature-section {
-    min-height: auto;
+    min-height: 80vh;
     padding: 3rem var(--section-padding-x, 1rem);
   }
   .features-grid {
@@ -44,11 +44,6 @@
   .features-grid {
     gap: 1.5rem;
   }
-  .feature-card h3 {
-    font-size: 0.85rem;
-  }
-  .feature-card p,
-  .feature-card ins {
-    font-size: 0.85rem;
-  }
+ 
+  
 }
