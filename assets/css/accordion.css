@@ -4,10 +4,9 @@
   font-family: "Inter", system-ui, sans-serif;
   display: flex;
   justify-content: center;
-  /* padding: 40px 20px; */
-  min-height: 70vh;
-  display: flex;
   align-items: center;
+  min-height: 70vh;
+  padding: var(--section-padding-y, 4rem) var(--section-padding-x, 1.5rem);
 }
 .faq-title {
   text-align: center;
@@ -29,12 +28,52 @@
   max-width: 1000px;
 }
 
+@media (max-width: 768px) {
+  .faq-section {
+    min-height: auto;
+    padding: 3rem var(--section-padding-x, 1rem);
+  }
+  .faq-section h2 {
+    font-size: 1.75rem;
+  }
+  .faq-section p {
+    font-size: 13px;
+  }
+  .tabs {
+    gap: 8px;
+    margin-bottom: 2.5rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  .tab-btn {
+    padding: 8px 16px;
+    font-size: 0.75rem;
+  }
+  .accordion-trigger {
+    padding: 18px 0;
+    font-size: 0.9rem;
+  }
+  .accordion-inner p {
+    font-size: 0.85rem;
+    padding-bottom: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-section h2 {
+    font-size: 1.5rem;
+  }
+  .tab-btn {
+    padding: 6px 12px;
+    font-size: 0.7rem;
+  }
+}
+
 .tabs {
   display: flex;
   justify-content: center;
   gap: 12px;
   margin-bottom: 4rem;
-  flex-wrap: wrap;
 }
 
 .tab-btn {
@@ -89,7 +128,7 @@
 }
 
 .accordion-trigger[aria-expanded="true"] .icon {
-  transform: rotate(225deg);
+  transform: rotate(-135deg);
 }
 
 .accordion-content {

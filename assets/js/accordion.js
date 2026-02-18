@@ -12,7 +12,6 @@ const faqData = {
   shipping: [
     {
       question: "DO YOU OFFER INTERNATIONAL SHIPPING?",
-      // This text is from your screenshot (looks like it might be placeholder text from the Returns section):
       answer:
         "Items can be returned within 14 days of receipt, provided they are unworn, unwashed, and in original condition with tags attached.",
     },

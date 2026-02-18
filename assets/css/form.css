@@ -5,7 +5,7 @@
   justify-content: center;
   align-items: center;
   min-height: 60vh;
-  /* padding: 40px 20px; */
+  padding: var(--section-padding-y, 4rem) var(--section-padding-x, 1.5rem);
 }
 
 .container {
@@ -223,22 +223,45 @@
 }
 
 @media (max-width: 768px) {
+  .form-section {
+    padding: 3rem var(--section-padding-x, 1rem);
+  }
   .container {
     grid-template-columns: 1fr;
     gap: 40px;
   }
   .form-grid {
     grid-template-columns: 1fr;
-    gap: 40px;
+    column-gap: 0;
+    row-gap: 2rem;
+    margin-bottom: 2.5rem;
   }
   .info-col {
     min-height: auto;
-    margin-bottom: 20px;
+    margin-bottom: 0;
   }
   .form-title {
-    font-size: 2.5rem;
+    font-size: 2rem;
+  }
+  .subtitle {
+    max-width: none;
   }
   .homepage-link {
-    margin-top: 30px;
+    margin-top: 2rem;
+    margin-left: var(--section-padding-x, 1rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .form-title {
+    font-size: 1.65rem;
+  }
+  .radio-group {
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  .btn-submit {
+    padding: 14px 36px;
+    font-size: 0.9rem;
   }
 }

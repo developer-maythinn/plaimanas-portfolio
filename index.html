@@ -10,22 +10,41 @@
     <link rel="stylesheet" href="assets/css/feature.css" />
     <link rel="stylesheet" href="assets/css/accordion.css" />
     <link rel="stylesheet" href="assets/css/form.css" />
-    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/currency.css" />
+    <link rel="stylesheet" href="assets/css/menu.css" />
   </head>
   <body>
     <header class="nav-header">
       <div class="nav-container">
         <nav>
-          <div class="language">th - usd</div>
-          <ul>
+          <details id="currency">
+            <summary id="selected">TH - THB</summary>
+
+            <ul>
+              <li onclick="swap(this)">US - USD</li>
+            </ul>
+          </details>
+          <div class="toggle" onclick="document.body.classList.toggle('open')">
+            <span></span><span></span>
+          </div>
+
+          <ul class="nav-ul">
             <li>
               <a href="#">Women</a>
             </li>
             <li>
               <a href="#">Collections</a>
             </li>
-            <li>
-              <a href="#">Editorial</a>
+
+            <li class="menu-container">
+              <a class="trigger">EDITORIAL</a>
+              <ul class="menu-list">
+                <li><a href="#1">A.S.C</a></li>
+                <li><a href="#">BAZAAR</a></li>
+                <li><a href="#">ELLE</a></li>
+                <li><a href="#">GQ</a></li>
+              </ul>
             </li>
             <li>
               <a href="#">News</a>
@@ -36,7 +55,7 @@
           </ul>
           <div class="auth-nav">
             <a href="#">Sign in</a>
-            <!-- <img src="assets/images/bag-shopping.svg" alt="bag" /> -->
+
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -56,6 +75,30 @@
         </nav>
       </div>
     </header>
+    <nav class="nav">
+      <ul class="mobile-nav-ul">
+        <li><a href="#women" class="menu-link">Women</a></li>
+        <li><a href="#collections" class="menu-link">Collections</a></li>
+
+        <li class="has-sub" onclick="this.classList.toggle('active')">
+          <a href="javascript:void(0)">EDITORIAL ▾</a>
+          <ul class="sub-menu">
+            <li><a href="#asc" class="menu-link">A.S.C</a></li>
+            <li><a href="#bazaar" class="menu-link">BAZAAR</a></li>
+            <li><a href="#elle" class="menu-link">ELLE</a></li>
+            <li><a href="#gq" class="menu-link">GQ</a></li>
+            <li>
+              <a href="#lofficiel" class="menu-link">L’OFFICIAL THAILAND</a>
+            </li>
+            <li><a href="#numero" class="menu-link">NUMERO</a></li>
+            <li><a href="#vogue" class="menu-link">VOGUE</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#news" class="menu-link">News</a></li>
+        <li><a href="#stories" class="menu-link">Stories</a></li>
+      </ul>
+    </nav>
     <div class="logo-container">
       <img src="assets/images/PLAIMANAS.svg" alt="logo" />
     </div>
@@ -374,6 +417,7 @@
               <li><a href="#">Women</a></li>
               <li><a href="#">Collections</a></li>
               <li><a href="#">Editorial</a></li>
+
               <li><a href="#">Stories</a></li>
             </ul>
           </div>
@@ -428,5 +472,6 @@
     <script src="assets/js/collection.js"></script>
     <script src="assets/js/accordion.js"></script>
     <script src="assets/js/form.js"></script>
+    <script src="assets/js/currency.js"></script>
   </body>
 </html>

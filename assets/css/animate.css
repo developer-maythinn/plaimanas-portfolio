@@ -39,3 +39,31 @@
     transform: translateX(-50%);
   }
 }
+
+@media (max-width: 768px) {
+  .track {
+    gap: 2rem;
+  }
+  .content-group {
+    gap: 2rem;
+    font-size: 2.25rem;
+  }
+  .content-group svg {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .track {
+    gap: 1.25rem;
+  }
+  .content-group {
+    gap: 1.25rem;
+    font-size: 1.5rem;
+  }
+  .content-group svg {
+    width: 32px;
+    height: 32px;
+  }
+}
