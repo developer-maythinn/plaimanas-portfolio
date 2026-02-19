@@ -1,3 +1,6 @@
+details[open]#currency summary {
+  color: var(--black-500);
+}
 #currency {
   position: relative;
   font-family: sans-serif;
@@ -7,16 +10,15 @@
   summary {
     list-style: none;
     cursor: pointer;
-    padding: 8px 12px;
+    /* padding: 8px 12px; */
     border-radius: 4px;
     display: flex;
     align-items: center;
     gap: 8px;
-    color: #333;
+    color: var(--black);
+    font-size: 13px;
   }
-  summary:hover {
-    background: #f5f5f5;
-  }
+
   summary::after {
     content: "";
     width: 20px;
@@ -27,7 +29,6 @@
     transition: transform 0.2s ease;
   }
 
-  /* Rotate the icon when open */
   details[open] summary::before {
     transform: rotate(90deg);
   }
@@ -35,22 +36,19 @@
     position: absolute;
     top: 100%;
     left: 0;
-    min-width: 100%;
-    margin: 4px 0;
+    /* min-width: 100%; */
+    margin: 12px 0;
     padding: 4px 0;
     list-style: none;
-    background: #fff;
+    background: var(--text-primary);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    border-radius: 4px;
   }
 
   li {
     padding: 8px 12px;
     cursor: pointer;
     white-space: nowrap;
-    color: #333;
-  }
-  li:hover {
-    background: #f9f9f9;
+    color: var(--black);
+    font-size: 13px;
   }
 }

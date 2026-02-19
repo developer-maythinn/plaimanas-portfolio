@@ -26,9 +26,10 @@
   grid-column: span 2;
   aspect-ratio: 2 / 1;
 }
-.card:first-child h2{
+.card:first-child h2 {
   font-size: 3.75rem;
 }
+
 .media {
   position: absolute;
   inset: 0;
@@ -75,8 +76,20 @@
   .card h2 {
     font-size: 1.75rem;
   }
-  .card:first-child h2{
+  .card:first-child h2 {
     font-size: 2.5rem;
+  }
+  .card .media {
+    position: absolute;
+    height: initial;
+    width: 280%;
+    inset: initial;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+    top: -52%;
+  }
+  .card:nth-child(3) .media {
+    top: -40%;
   }
 }
 

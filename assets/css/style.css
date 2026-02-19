@@ -184,18 +184,25 @@ ul {
 /* **************************************** */
 
 .logo-container {
-  position: fixed;
   height: 140px;
   top: 4.5rem;
   left: 30px;
   z-index: 999;
-  mix-blend-mode: difference;
   padding: 0 1rem;
 }
-.logo-container img {
+.logo-container,
+.mobile-logo-container {
+  mix-blend-mode: difference;
+  position: fixed;
+}
+.logo-container img, .mobile-logo-container img {
   max-height: 100%;
   width: 100%;
   display: block;
+}
+.mobile-logo-container {
+  padding: 0 0.6rem;
+  bottom: 1rem;
 }
 
 .section-container {
@@ -404,7 +411,6 @@ ul {
   .bestseller-section .sticky-text {
     margin-top: 12vh;
   }
- 
 
   .bestseller-section .sticky-container {
     min-height: 13rem;
