@@ -20,7 +20,7 @@
 }
 
 .footer-column h3 {
-  font-size: 13px;
+  font-size: var(--fs-sm);
   font-weight: 400;
   margin-bottom: 25px;
   font-family: "Arial";

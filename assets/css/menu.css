@@ -1,4 +1,3 @@
-
 .toggle {
   position: absolute;
   left: 50%;
@@ -40,7 +39,7 @@ body.open .toggle span:nth-child(2) {
   left: 0;
   width: 100%;
   height: 100dvh;
-  background: #fff;
+  background: var(--text-primary);
   padding-top: 4rem;
   text-align: center;
   opacity: 0;
@@ -62,7 +61,7 @@ body.open .nav {
 
 .mobile-nav-ul a {
   text-transform: uppercase;
-  font-size: 13px;
+  font-size: var(--fs-sm);
 }
 
 .sub-menu {
@@ -84,7 +83,7 @@ body.open .nav {
 }
 
 .sub-menu li a {
-  font-size: 13px;
+  font-size: var(--fs-sm);
   color: #000;
   display: block;
   padding: 6px;

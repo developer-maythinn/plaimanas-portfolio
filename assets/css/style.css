@@ -20,8 +20,8 @@
   --black-300: rgba(0, 0, 0, 0.3);
   --black-500: rgba(0, 0, 0, 0.5);
   --fs-lg: 2.5rem;
+  --fs-sm: var(--fs-sm);
   --white-500: #f8f9f8;
-  /* Responsive spacing – use in sections for consistency */
   --section-padding-y: 4rem;
   --section-padding-x: 1.5rem;
   --content-max-width: 45%;
@@ -77,14 +77,14 @@ ul {
   padding: 0rem var(--nav-padding-x);
   justify-content: space-between;
   min-height: 45px;
-  background-color: #fff;
+  background-color: var(--text-primary);
 }
 .nav-header nav .nav-ul {
   display: none;
   gap: var(--nav-gap);
 }
 .nav-header nav a {
-  font-size: 13px;
+  font-size: var(--fs-sm);
 }
 .nav-header nav ul a {
   transition: 0.5s;
@@ -195,7 +195,8 @@ ul {
   mix-blend-mode: difference;
   position: fixed;
 }
-.logo-container img, .mobile-logo-container img {
+.logo-container img,
+.mobile-logo-container img {
   max-height: 100%;
   width: 100%;
   display: block;
@@ -206,7 +207,7 @@ ul {
 }
 
 .section-container {
-  background-color: #fff;
+  background-color: var(--text-primary);
 }
 /* ********************* hero section ******************* */
 .hero-section video {
@@ -387,7 +388,7 @@ ul {
     padding: var(--section-padding-y) 0;
   }
   .content b {
-    font-size: 13px;
+    font-size: var(--fs-sm);
   }
   .content p {
     font-size: 12px;

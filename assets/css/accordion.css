@@ -17,7 +17,7 @@
 }
 .faq-section h2,
 .faq-section p {
-  color: #fff;
+  color: var(--text-primary);
 }
 .faq-section p {
   font-size: 14px;
@@ -82,7 +82,7 @@
   padding: 10px 24px;
   border-radius: 99px;
   cursor: pointer;
-  font-size: 13px;
+  font-size: var(--fs-sm);
   font-weight: 600;
   transition: all 0.2s ease;
 }
@@ -120,8 +120,8 @@
 .icon {
   width: 12px;
   height: 12px;
-  border-right: 2px solid #fff;
-  border-bottom: 2px solid #fff;
+  border-right: 2px solid var(--text-primary);
+  border-bottom: 2px solid var(--text-primary);
   transform: rotate(45deg);
   transition: transform var(--transition-speed) ease;
 }

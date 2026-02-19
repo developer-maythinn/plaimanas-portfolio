@@ -192,7 +192,7 @@
   top: 100%;
   left: 0;
   width: 100%;
-  background: #fff;
+  background: var(--text-primary);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   z-index: 100;
   margin-top: 10px;
@@ -229,7 +229,9 @@
   height: 16px;
   accent-color: var(--text-main);
 }
-.checkbox-group input { display: none; }
+.checkbox-group input {
+  display: none;
+}
 
 .box {
   height: 20px;
@@ -259,7 +261,7 @@
 
 .btn-submit {
   background-color: var(--black);
-  color: #fff;
+  color: var(--text-primary);
   border: none;
   padding: 17px 46px;
   font-size: 1rem;
@@ -287,7 +289,7 @@
     row-gap: 2rem;
     margin-bottom: 2.5rem;
   }
-  .form-title{
+  .form-title {
     width: 100%;
   }
   .info-col {
